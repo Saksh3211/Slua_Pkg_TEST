@@ -1,0 +1,11 @@
+{
+    "name": "Slua_pkg_TEST",
+    "version": "1.0.0",
+    "files": [
+        "__init__.slua"
+    ],
+    "c_sources": [
+        "mathx.c"
+    ],
+    "deps": []
+}

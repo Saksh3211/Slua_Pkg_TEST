@@ -1,0 +1,27 @@
+--!!type:strict
+
+extern function c_add(a: int, b: int): int
+extern function c_mul(a: int, b: int): int
+extern function c_sub(a: int, b: int): int
+extern function c_div(a: number, b: number): number
+extern function c_pow_i(b: int, e: int): int
+
+export function add(a: int, b: int): int
+     return c_add(a, b)
+end
+
+export function mul(a: int, b: int): int
+     return c_mul(a, b)
+end
+
+export function sub(a: int, b: int): int
+     return c_sub(a, b)
+end
+
+export function div(a: number, b: number): number
+     return c_div(a, b)
+end
+
+export function pow(b: int, e: int): int
+     return c_pow_i(b, e)
+end
