@@ -1,8 +1,8 @@
 {
-    "name": "Slua_pkg_TEST",
+    "name": "Sarn_pkg_TEST",
     "version": "1.0.0",
     "files": [
-        "__init__.slua"
+        "__init__.sarn"
     ],
     "c_sources": [
         "mathx.c"
